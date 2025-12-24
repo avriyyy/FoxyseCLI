@@ -1,0 +1,6 @@
+groq
+hyperliquid-python-sdk
+pandas
+python-dotenv
+rich
+eth_account
